@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  Researcher at <b>BITS Pilani</b> · Previously autonomous-vehicle research at <b>TiHAN, IIT Hyderabad</b>
+  Research Instructor, Autonomous Vehicles Lab, <b>BITS Pilani</b> (Hyderabad Campus) · Previously <b>TiHAN, IIT Hyderabad</b>
 </p>
 
 <p align="center">
@@ -22,15 +22,17 @@
 - 👁️ **Computer vision:** I train AI models that help cameras spot cars, people and objects in real time.
 - 🚗 **Self-driving vehicles:** I write the software that plans a vehicle's route and controls its steering, brakes and speed.
 - 🛸 **Drones (UAV):** I work on secure radio links between drones and ground stations that keep working even when someone tries to jam them.
-- 💼 **Open to roles:** Computer Vision Engineer · Machine Learning Engineer · Robotics Engineer · UAV / Drone Engineer
+- 💼 **Open to roles:** Computer Vision Engineer · ADAS / Perception Engineer · Machine Learning Engineer · Robotics Engineer · UAV / Drone Engineer
 
 ---
 
 ### 🏆 Highlights
 
+- Built **vision-based automatic emergency braking** on a real test vehicle: a stereo camera and AI detect pedestrians, cars and two-wheelers, measure their distance and brake the vehicle in real time.
 - Trained **YOLO object-detection models** on **108,000+ road images**, reaching **90.7% mAP@0.5** (a standard detection-accuracy score).
 - Built a **camera-based driver-assistance (ADAS) system** using ZED stereo cameras for the Suzuki Solio vehicle project with Suzuki Corporation, Japan.
-- Designed **secure, jam-resistant drone communication** using software-defined radios, encryption and frequency hopping.
+- Designed **secure, jam-resistant drone communication** on USRP software-defined radios, with LoRa-style chirp modulation in Python, encryption and frequency hopping.
+- Published **"Toward Reliable UAV Control: Evaluating Networking Strategies over 5G Infrastructure"** at IEEE VTC2026-Fall ([paper](https://doi.org/10.1109/VTC2026-FALL68024.2026.11758329)).
 - Built a **safety-gear violation detection system** with computer vision for Jindal Steel and Power.
 
 ---
@@ -46,7 +48,7 @@
 | 🕹️ **[Drive-by-Wire Controls](https://github.com/manish-gupta-in/Custom_DBW_Controls)** | Connects a vehicle's computer to its steering, brake and throttle hardware | Python · CAN bus |
 | 📹 **[Security Camera Streamer](https://github.com/manish-gupta-in/Camera_Broadcasting)** | Records camera video and streams it live on a local network or the internet | Python |
 | 🔒 **[Hybrid AES + RSA Encryption](https://github.com/manish-gupta-in/Hybrid-AES-RSA-Encryption-System)** | Keeps files safe by encrypting them with two combined methods | Python · Cryptography |
-| 📡 **Secure Drone Radio Link (Anti-Jamming)** | Encrypted drone communication that keeps working under jamming. *Private, demo on request* | USRP · GNU Radio · MAVLink · LoRa |
+| 📡 **Secure Drone Radio Link (Anti-Jamming)** | Encrypted drone communication that keeps working under jamming. *Private, demo on request* | USRP · Python · LoRa |
 
 ---
 
@@ -66,7 +68,6 @@
 #### 🤖 Robotics & Self-Driving Vehicles
 
 ![ROS2](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![Autoware](https://img.shields.io/badge/Autoware-444444?style=for-the-badge)
 ![CAN](https://img.shields.io/badge/CAN%20%2F%20SocketCAN-222222?style=for-the-badge)
 ![LiDAR](https://img.shields.io/badge/LiDAR-555555?style=for-the-badge)
 ![GNSS](https://img.shields.io/badge/GNSS%20%2F%20RTK-2E7D32?style=for-the-badge)
